@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        /* Section Background with Transparent Overlay */
+        .feature-section {
+            position: relative;
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: white;
+        }
+        .feature-section::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5); /* Transparency */
+            z-index: 0;
+        }
+        .feature-section .container {
+            position: relative;
+            z-index: 1;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .card h5 {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Home Section -->
+<section id="home" class="jumbotron-custom text-center text-white d-flex align-items-center" style="height: 100vh; background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Explore the World with TravelGo</h1>
+    <p class="lead">From iconic cities to hidden gems, we bring your travel dreams to life.</p>
+    <a href="#destinations" class="btn btn-primary btn-lg mt-3">Start Your Journey</a>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="feature-section py-5">
+  <div class="container text-center">
+    <h2 class="mb-4 fw-bold">Why Choose TravelGo?</h2>
+    <p class="mb-5">We specialize in creating unforgettable travel experiences at unbeatable prices. Whether you're seeking adventure, romance, or relaxation, we have a perfect trip for you.</p>
+    
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3">
+          <i class="bi bi-globe2 fs-1 text-primary mb-3"></i>
+          <h5>Worldwide Destinations</h5>
+          <p>From bustling cities to quiet beaches — choose from 100+ travel spots worldwide.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3">
+          <i class="bi bi-cash-stack fs-1 text-success mb-3"></i>
+          <h5>Affordable Packages</h5>
+          <p>We make travel possible for everyone, without compromising on comfort.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3">
+          <i class="bi bi-star-fill fs-1 text-warning mb-3"></i>
+          <h5>Top-Rated Experiences</h5>
+          <p>Hand-picked hotels, guides, and tours — so your trip is nothing short of perfect.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

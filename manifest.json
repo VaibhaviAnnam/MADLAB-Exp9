@@ -1,0 +1,21 @@
+{
+    "name":"Flutter App",
+    "short_name":"Flutapp",
+    "start_url":"/index.html",
+    "display":"standalone",
+    "background_color":"#FFE902",
+    "theme_color":"#FFE902",
+    "orientation":"portrait-primary",
+    "icons":[
+        {
+            "src":"images/Exp1.png",
+            "type":"image/png",
+            "sizes":"72x72"
+        },
+{
+            "src":"images/Exp2.png",
+            "type":"image/png",
+            "sizes":"144x144"
+        }
+    ]
+}

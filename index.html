@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href ="manifest.json">
+
+  <title>Travel Booking Website</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+  /* Custom Styles */
+  body {
+    font-family: Arial, sans-serif;
+  }
+  .jumbotron-custom {
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+    color: white;
+    padding: 5rem 2rem;
+  }
+
+  .card img {
+    transition: transform 0.3s;
+  }
+  .card:hover img {
+    transform: scale(1.05);
+  }
+  .card-img-top {
+    height: 250px; /* uniform height for all */
+    object-fit: cover; /* keep aspect ratio & crop */
+  }
+  .logo-img {
+  height: 35px;  /* Make logo smaller */
+  width: auto;   /* Maintain aspect ratio */
+}
+
+  footer {
+    background-color: #222;
+    color: white;
+    padding: 1rem 0;
+  }
+  .breadcrumb-container {
+  display: flex;
+  gap: 40px; /* space between breadcrumb trails */
+  align-items: center;
+}
+
+.breadcrumb {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.breadcrumb li a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.breadcrumb li a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb li::after {
+  content: "/";
+  margin-left: 5px;
+  color: gray;
+}
+
+.breadcrumb li:last-child::after {
+  content: "";
+}
+.breadcrumb li:last-child {
+  font-weight: bold;
+  color: #333;
+}
+
+
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold d-flex align-items-left" href="#">
+  <img src="images/logo.jpeg" alt="TravelGo Logo" class="logo-img me-2">
+  <span>TravelGo</span>
+</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+  
+        <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Jumbotron -->
+<div class="jumbotron-custom text-center">
+  <h1 class="display-4 fw-bold">Book Your Next Adventure</h1>
+  <p class="lead">Exclusive deals and unforgettable experiences await you!</p>
+  <a href="booking.html" class="btn btn-primary btn-lg">Book Now</a>
+</div>
+
+<!-- Grid System: Top Destinations -->
+<div class="container mb-5">
+  <h2 class="text-center mb-4 fw-bold">Top Destinations</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+  
+        <img src="images/image1.jpeg"class="card-img-top" alt="Paris">
+
+        <div class="card-body">
+          <h5 class="card-title">Paris</h5>
+          <p class="card-text">Explore the romantic city of lights and love.</p>
+          <a href="pairs.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="images/image2.jpeg" class="card-img-top" alt="Maldives">
+        <div class="card-body">
+          <h5 class="card-title">Maldives</h5>
+          <p class="card-text">Relax on pristine beaches and enjoy turquoise waters.</p>
+          <a href="maldives.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+    <img src="images/image3.avif"class="card-img-top" alt="Tokyo">
+
+        <div class="card-body">
+          <h5 class="card-title">Tokyo</h5>
+          <p class="card-text">Experience the blend of ancient culture and technology.</p>
+          <a href="tokyo.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- More Destinations -->
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="images/image4.jpeg" class="card-img-top" alt="New York">
+        <div class="card-body">
+          <h5 class="card-title">New York</h5>
+          <p class="card-text">Discover the city that never sleeps.</p>
+          <a href="newyork.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="images/image5.jpg" class="card-img-top" alt="Dubai">
+        <div class="card-body">
+          <h5 class="card-title">Dubai</h5>
+          <p class="card-text">Shop, dine, and explore futuristic skyscrapers.</p>
+          <a href="dubai.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="images/image6.jpeg" class="card-img-top" alt="Bali">
+        <div class="card-body">
+          <h5 class="card-title">Bali</h5>
+          <p class="card-text">Unwind in a tropical paradise filled with culture.</p>
+          <a href="bali.html" class="btn btn-success">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="breadcrumb-container">
+  <!-- First breadcrumb -->
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+      <li class="breadcrumb-item"><a href="book-now.html">Book Now</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Submit Booking</li>
+    </ol>
+  </nav>
+
+  <!-- Second breadcrumb -->
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+      <li class="breadcrumb-item"><a href="destinations.html">Destinations</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Learn More</li>
+    </ol>
+  </nav>
+</div>
+
+
+
+<!-- Footer -->
+<footer class="text-center">
+  &copy; 2025 TravelGo. All rights reserved.
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Your App JS -->
+<script src="App.js"></script>
+
+<!-- Service Worker Registration -->
+<script src="sw.js"></script>
+
+</body>
+</html>
